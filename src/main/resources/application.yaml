@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: BuscaCEP
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cepdb
+    username: postgres
+    password: 123456
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+
+logging:
+  level:
+    org.flywaydb: DEBUG

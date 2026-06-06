@@ -1,0 +1,17 @@
+{
+  "priority": 10,
+  "request": {
+    "method": "GET",
+    "urlPattern": "/v1/cep/[0-9]{8}"
+  },
+  "response": {
+    "status": 404,
+    "jsonBody": {
+      "erro": "CEP não encontrado"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+
+}

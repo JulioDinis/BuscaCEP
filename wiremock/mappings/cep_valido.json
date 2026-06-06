@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/v1/cep/19470013"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "cep": "19470-013",
+      "logradouro": "Rua Florianopolis",
+      "bairro": "Centro",
+      "localidade": "Presidente Epitácio",
+      "uf": "SP"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
