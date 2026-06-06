@@ -18,3 +18,7 @@ spring:
 logging:
   level:
     org.flywaydb: DEBUG
+
+cep:
+  api:
+    url: http://localhost:8081
