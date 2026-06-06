@@ -49,7 +49,7 @@ public class CepServiceImpl implements CepService {
             throw new CepNaoEncontradoException(cep);
         } catch (FeignException e) {
 
-        log.error("Erro ao consultar CEP {}", cep, e);
+        log.error("Erro ao consultar CEP {}", cep);
 
         throw new ServicoCepIndisponivelException();
     }
