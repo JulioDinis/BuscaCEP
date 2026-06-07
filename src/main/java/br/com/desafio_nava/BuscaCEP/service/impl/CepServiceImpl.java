@@ -13,7 +13,6 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
-import java.util.logging.Logger;
 
 @Service
 @RequiredArgsConstructor
@@ -25,7 +24,6 @@ public class CepServiceImpl implements CepService {
     private final LogConsultaRepository repository;
 
     @Override
-
     public CepResponse buscar(String cep) {
 
         try{
