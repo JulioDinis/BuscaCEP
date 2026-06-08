@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/v1/cep/30140071"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "cep": "30140-071",
+      "logradouro": "Avenida Afonso Pena",
+      "bairro": "Centro",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

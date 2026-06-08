@@ -28,12 +28,12 @@ public class LogController {
 
     @GetMapping
     public Page<LogConsulta> listar(
-            @RequestParam(defaultValue = "1") int pagina,
-            @RequestParam(defaultValue = "10") int quantidade,
-            @RequestParam(defaultValue = "dataHoraConsulta") String classificar,
-            @RequestParam(defaultValue = "desc") String ordem) {
+            @RequestParam(defaultValue = "1") int page,
+            @RequestParam(defaultValue = "10") int size,
+            @RequestParam(defaultValue = "dataHoraConsulta") String sort,
+            @RequestParam(defaultValue = "desc") String direction) {
 
-        Pageable pageable = PageRequest.of(pagina, quantidade, Sort.by(Sort.Direction.fromString(ordem), classificar));
+        Pageable pageable = PageRequest.of(page, size, Sort.by(Sort.Direction.fromString(sort), direction));
 
         return service.listar(pageable);
     }
@@ -48,7 +48,7 @@ public class LogController {
         return service.buscarUltimas();
     }
 
-    @GetMapping("/logs/periodo")
+    @GetMapping("/periodo")
     public List<LogConsulta> buscarPorPeriodo(
             @Parameter(description = "Data inicial", example = "05/06/2026")
             @RequestParam @DateTimeFormat(pattern = "dd/MM/yyyy") LocalDate inicio,

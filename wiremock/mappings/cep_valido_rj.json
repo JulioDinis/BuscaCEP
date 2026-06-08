@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/v1/cep/20040020"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "cep": "20040-020",
+      "logradouro": "Rua da Assembleia",
+      "bairro": "Centro",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}
