@@ -33,7 +33,7 @@ public class LogController {
             @RequestParam(defaultValue = "dataHoraConsulta") String sort,
             @RequestParam(defaultValue = "desc") String direction) {
 
-        Pageable pageable = PageRequest.of(page, size, Sort.by(Sort.Direction.fromString(sort), direction));
+        Pageable pageable = PageRequest.of(page, size, Sort.by(Sort.Direction.fromString(direction), sort));
 
         return service.listar(pageable);
     }
