@@ -70,6 +70,7 @@ public class CepController {
                     ))
     })
     public CepResponse buscarCep(@PathVariable String cep) {
+        cep = cep.replaceAll("\\D", "");
         return cepService.buscar(cep);
     }
 }
