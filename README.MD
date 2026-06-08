@@ -75,14 +75,6 @@ A aplicação utiliza containers Docker para disponibilizar os serviços necess�
 | Mock API CEP          | 8081  |
 | Aplicação Spring Boot | 8080  |
 
-## CEPS Disponíveis no Mock para consulta
-
-| CEP         | Cidade                                  |
-|-------------|-----------------------------------------|
-| 19470013    | Presidente Epitácio - Rua Florianopolis |
-| 01001000    | São Paulo - Praça da Sé                 |
-| 20040020    | Rio de Janeiro - Rua da Assembleia      |
-| 30140071    | Belo Horizonte - Avenida Afonso Pena    |
 
 ## Subindo os containers
 (É necessário que o Docker esteja em execução na máquina.) <br>
@@ -149,6 +141,15 @@ Após iniciar a aplicação, a documentação interativa estará disponível em:
 - Swagger UI: http://localhost:8080/swagger-ui/index.html
 - OpenAPI JSON: http://localhost:8080/v3/api-docs
 
+
+## CEPS Disponíveis no Mock para consulta
+
+| CEP         | Cidade                                  |
+|-------------|-----------------------------------------|
+| 19470013    | Presidente Epitácio - Rua Florianopolis |
+| 01001000    | São Paulo - Praça da Sé                 |
+| 20040020    | Rio de Janeiro - Rua da Assembleia      |
+| 30140071    | Belo Horizonte - Avenida Afonso Pena    |
 
 # Endpoints
 
